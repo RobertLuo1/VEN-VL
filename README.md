@@ -30,7 +30,7 @@ Code in this repository is built upon several public repositories. Thanks for th
 ## ⭐️ BibTeX
 if you find it helpful, please cite
 ```
-@article{luo2024cohd,
+@article{wu2026ven-vl,
   title={VEN-VL: A Visual Ensemble MoE Framework for Effective and Efficient Multi-Modal Understanding},
   author={Wu, Yinghao and Luo, Zhuoyan and Yu, Yiyao and Yu, zhaojian and Yang Yujiu and Zhang, Xiao-ping},
   journal={arXiv preprint arXiv:2605.25952},
