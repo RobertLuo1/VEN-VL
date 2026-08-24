@@ -7,7 +7,8 @@ Tsinghua University
 <a href='https://arxiv.org/pdf/2605.25952'><img src='https://img.shields.io/badge/ArXiv-2605.25952-red'></a>
 
 ## 🔥 Updates
-- [2026/05/25] 🔥🔥🔥 The code is coming soon.
+- [2026/08/24] 🔥🔥🔥 VEN-VL is accepted by EMNLP 2026
+- [2026/05/25] The code is coming soon.
 
 ## 📖 Abstract
 Despite the remarkable progress achieved by recent efficient methods in accelerating multimodal understanding, they still suffer from noticeable performance degradation.
